@@ -21,13 +21,6 @@ I'm a Data Analysis student exploring data — from cleaning, handling various t
 <br><br>
 
  
-<h2 style="border-bottom: 2px solid #d8dee4; color: #282d33;"> 📊 GitHub Activity </h2> <br>
- 
-<img src="https://ghchart.rshah.org/355E3B/dptmej03" alt="dptmej03's GitHub chart" style="height: 200px;">
-<br><br>
-
- 
- 
 <h2 style="border-bottom: 2px solid #d8dee4; color: #282d33;"> 🧑‍💻 Blog / Contact </h2> <br>
 <a href="https://velog.io/@dptmej/posts"><img src="https://img.shields.io/badge/Velog-20C997?style=flat&logo=Velog&logoColor=white"></a>
 <a href="mailto:estherkim610@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=Gmail&logoColor=white"></a>
