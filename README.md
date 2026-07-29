@@ -2,7 +2,6 @@
 
 ![header](https://capsule-render.vercel.app/api?type=Blur&color=auto&height=300&section=header&text=Hi%20I%27m%20Esther&fontSize=70&fontColor=000000)
 
----
  
 I'm a Data Analysis student exploring data — from cleaning, handling various types of data (images, text, etc.) to analyzing and visualizing with Python and R. I care about turning data into decisions and interesting stories behind the data 📈
  
@@ -20,15 +19,11 @@ I'm a Data Analysis student exploring data — from cleaning, handling various t
 <img src="https://img.shields.io/badge/Railway-0B0D0E?style=flat&logo=Railway&logoColor=white">
 <img src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=Vercel&logoColor=white">
 <br><br>
- 
-<h2 style="border-bottom: 2px solid #d8dee4; color: #282d33;"> 💻 Most Used Languages </h2> <br>
- 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dptmej03&layout=compact">
-<br><br>
+
  
 <h2 style="border-bottom: 2px solid #d8dee4; color: #282d33;"> 📊 GitHub Activity </h2> <br>
  
-<img src="https://ghchart.rshah.org/B5D8B0/dptmej03" alt="dptmej03's GitHub chart" style="height: 200px;">
+<img src="https://ghchart.rshah.org/355E3B/dptmej03" alt="dptmej03's GitHub chart" style="height: 200px;">
 <br><br>
 
  
