@@ -4,7 +4,9 @@
 
  
 I'm a Data Analysis student interested in multimodal AI
+
 I explore audio (ASR, speaker diarization), image, and natural language data, from cleaning and analysis to visualization with Python and R.
+
 I care about solving real problems and helping people through data and AI, and I enjoy finding the stories behind it 📈
  
 ---
