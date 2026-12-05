@@ -3,7 +3,9 @@
 ![header](https://capsule-render.vercel.app/api?type=Blur&color=auto&height=300&section=header&text=Hi%20I%27m%20Esther&fontSize=70&fontColor=000000)
 
  
-I'm a Data Analysis student exploring data — from cleaning, handling various types of data (images, text, etc.) to analyzing and visualizing with Python and R. I care about turning data into decisions and interesting stories behind the data 📈
+I'm a Data Analysis student interested in multimodal AI
+I explore audio (ASR, speaker diarization), image, and natural language data, from cleaning and analysis to visualization with Python and R.
+I care about solving real problems and helping people through data and AI, and I enjoy finding the stories behind it 📈
  
 ---
  
