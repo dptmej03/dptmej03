@@ -3,7 +3,7 @@
 ![header](https://capsule-render.vercel.app/api?type=Blur&color=auto&height=300&section=header&text=Hi%20I%27m%20Esther&fontSize=70&fontColor=000000)
 
  
-I'm a Data Analysis student interested in multimodal AI
+I'm a Data Analysis student interested in applying AI and LLMs to real-world domains 🤖
 
 I explore audio (ASR, speaker diarization), image, and natural language data, from cleaning and analysis to visualization with Python and R.
 
